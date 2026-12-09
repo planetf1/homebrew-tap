@@ -1,25 +1,25 @@
 class Oxllm < Formula
   desc "Minimalist adaptive routing LLM proxy in Rust"
   homepage "https://github.com/planetf1/oxllm"
-  version "0.1.37"
+  version "0.1.39"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/oxllm/releases/download/v0.1.37/oxllm-aarch64-apple-darwin.tar.xz"
-      sha256 "bdadbe9a9c7176289607499740c44bd006721b4157189b340a5a0bf4920c65b4"
+      url "https://github.com/planetf1/oxllm/releases/download/v0.1.39/oxllm-aarch64-apple-darwin.tar.xz"
+      sha256 "283443022221b6da2d8b595dd39c025488c8661ce8c09d6f6814458daebfdecb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/oxllm/releases/download/v0.1.37/oxllm-x86_64-apple-darwin.tar.xz"
-      sha256 "e2431e45cc38bc998393d25c14d72beb8c8b98746e3c5e9ddfa5e53bb21bdc20"
+      url "https://github.com/planetf1/oxllm/releases/download/v0.1.39/oxllm-x86_64-apple-darwin.tar.xz"
+      sha256 "61a762b178d61877ba1295b4d92e50f9740bd707fdd8447a123841d4c20d5911"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/oxllm/releases/download/v0.1.37/oxllm-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fa8532f9ba5fe475b29386a311ec8ced7b93d5a02f8a8158dcce5ed0c6e13b29"
+      url "https://github.com/planetf1/oxllm/releases/download/v0.1.39/oxllm-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e60430f1f064ce515bdd230c04f043a2989c917c2947b4a070c0caa594c7956c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/oxllm/releases/download/v0.1.37/oxllm-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c4603cd8a3cefae7590701e70f9cb750a213a761ffdcc99457d8b455d78b157d"
+      url "https://github.com/planetf1/oxllm/releases/download/v0.1.39/oxllm-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f7231e7b03418b268e41f2816f15ca50cafbfea208ab0fedff3c7c60f5c92d0f"
     end
   end
   license "Apache-2.0"
