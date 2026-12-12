@@ -1,25 +1,25 @@
 class Sks3200 < Formula
   desc "CLI + TUI manager for XikeStor SKS3200-8E2X switches"
   homepage "https://github.com/planetf1/sks32kmon"
-  version "0.1.14"
+  version "0.1.15"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.14/sks3200-aarch64-apple-darwin.tar.xz"
-      sha256 "9915d2b1b1310b217289c5d42ca990f46713a7fa2a7e517c4624793d5511549e"
+      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.15/sks3200-aarch64-apple-darwin.tar.xz"
+      sha256 "20a114b28e8755c01958501da6b760b68604c3ac6de3d23642a196a4c3f7980a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.14/sks3200-x86_64-apple-darwin.tar.xz"
-      sha256 "f365a67fedc70d33cb50c95e57ac16adcd233f9b227ae6cc46bcea4f774dddd8"
+      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.15/sks3200-x86_64-apple-darwin.tar.xz"
+      sha256 "501011857c96a6cca210e8fd7942f501910764ad7da168d056857ecc8fce82bb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.14/sks3200-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ca61d3340702430eca900cba797a6f8805032f4cc044ed7f21479d4ca37cc214"
+      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.15/sks3200-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "55ec65d2ccaaf63a4787fd1f9f569629c1b191899dd89950a153fd98560e90aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.14/sks3200-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "cdd7b0ca7dbe7e20544cbc8d3feb76b90016d89310af8d9ec45d84aa8fc1029c"
+      url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.15/sks3200-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9c18d49c20b1ecb04fd2031ecc0312c7a56e5a52549a95845c54d4228bdad834"
     end
   end
   license "Apache-2.0"
