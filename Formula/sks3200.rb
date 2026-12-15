@@ -5,21 +5,21 @@ class Sks3200 < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.23/sks3200-aarch64-apple-darwin.tar.xz"
-      sha256 "96ce667a6bec0223e20f081c4c39fc5937d995851902ca5f69050810327999ce"
+      sha256 "0cfd8288c57b0d2a949c59ea5bda88a446dc6bca7063c3f3e174cf5943f09556"
     end
     if Hardware::CPU.intel?
       url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.23/sks3200-x86_64-apple-darwin.tar.xz"
-      sha256 "daee942adb50b570bc9b49379bc9e37e31facef1e784a7318e8e200c0351ca6d"
+      sha256 "847b384a27c313da8acff9c2045868b51b102b46f996cffdcd8f1dda93240453"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.23/sks3200-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "32af7704797bddb3b2d934240914790d4072339ccd8706a8f461d998ae45fb8c"
+      sha256 "e178a8d5f8115280ace12ab20d094c46e3db68b88b8f560c2edb5f28456283a3"
     end
     if Hardware::CPU.intel?
       url "https://github.com/planetf1/sks32kmon/releases/download/v0.1.23/sks3200-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "53a15245a5ed1edd8b23af38d65c88ecc66e51b475ff19e38d5949bec547277c"
+      sha256 "e13b6735a61626e258c7c012db9984623ff4a9788ea36a85a65cca14bf4958ca"
     end
   end
   license "Apache-2.0"
