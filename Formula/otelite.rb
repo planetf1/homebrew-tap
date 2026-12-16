@@ -1,25 +1,25 @@
 class Otelite < Formula
   desc "Otelite: OTLP receiver, dashboard, and CLI for local OpenTelemetry observability"
   homepage "https://github.com/planetf1/otelite"
-  version "0.1.162"
+  version "0.1.163"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/otelite/releases/download/v0.1.162/otelite-aarch64-apple-darwin.tar.xz"
-      sha256 "f40434c45eb796987c2e4f37061e59f363e900dbb71749865c167551c47fef39"
+      url "https://github.com/planetf1/otelite/releases/download/v0.1.163/otelite-aarch64-apple-darwin.tar.xz"
+      sha256 "82065e8e7f25bc62f95f7c2f300144cd10aebebb8e35c15032cf6a26c92429df"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/otelite/releases/download/v0.1.162/otelite-x86_64-apple-darwin.tar.xz"
-      sha256 "87c7ce7a58233f9e4fcd69122a18afb7714d89b65d49045f21f329b70674f50c"
+      url "https://github.com/planetf1/otelite/releases/download/v0.1.163/otelite-x86_64-apple-darwin.tar.xz"
+      sha256 "f1489341d1469501c6ba35171d5d7dcc00e81c2ce6e4b4abf4a0f43159ff6170"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/planetf1/otelite/releases/download/v0.1.162/otelite-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c0cc8eef2c0bb8c818538dcd855dd4492c37a7eab98f576b3f4881ef8db404c4"
+      url "https://github.com/planetf1/otelite/releases/download/v0.1.163/otelite-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b48b61e8838049ea857dd09dea5ce0903b5b7ce75103d32e99186aeb1401ca60"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/planetf1/otelite/releases/download/v0.1.162/otelite-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5ca7e4b3ad9212fd3b66e0c2c902b66d8546798ee4fbb73fe43f84abc993c0d5"
+      url "https://github.com/planetf1/otelite/releases/download/v0.1.163/otelite-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "cfc65d61f3699e1b0d3dcf3bc3de0d8e9d81bcb7d3c0eff97591a897a545bea1"
     end
   end
   license "Apache-2.0"
